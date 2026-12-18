@@ -52,6 +52,10 @@ So I want to do something for Scratch, like [AstraEditor](https://github.com/Ast
 
 QQ: 3091949883
 
+# Donate
+
+[Afdian](https://afdian.com/a/cyberneko)
+
 ***
 <div align="center">
 
